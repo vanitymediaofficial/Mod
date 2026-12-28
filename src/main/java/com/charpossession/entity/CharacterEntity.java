@@ -123,11 +123,6 @@ public abstract class CharacterEntity extends PathAwareEntity implements GeoEnti
     }
 
     @Override
-    public boolean canBreatheInWater() {
-        return true;
-    }
-
-    @Override
     protected void tickInVoid() {
         // Prevent void death; keep character safe.
     }
