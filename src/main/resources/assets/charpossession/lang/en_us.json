@@ -1,0 +1,18 @@
+{
+  "entity.charpossession.happy_character": "Happy Version",
+  "entity.charpossession.sad_character": "Sad Version",
+  "entity.charpossession.black_face_character": "Black Face Version",
+
+  "category.charpossession.main": "Character Possession",
+  "key.charpossession.open_gui": "Open Character Config GUI",
+  "key.charpossession.anim_emotional_sitting": "Emotional Sitting Animation",
+  "key.charpossession.anim_defeated_sitting": "Defeated Sitting Animation",
+  "key.charpossession.anim_sitting": "Sitting Animation",
+
+  "hud.charpossession.cancel_animation": "Press ESC to cancel animation",
+  "screen.charpossession.config.title": "Character Possession & Animation",
+  "screen.charpossession.inventory.title": "Character Inventory",
+
+  "command.charpossession.spawn.success": "Spawned %s character.",
+  "command.charpossession.remove.success": "Removed %d spawned character(s)."
+}
